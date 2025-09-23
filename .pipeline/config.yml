@@ -15,10 +15,10 @@ stages:
     sonarExecuteScan: false
   Release:
     cloudFoundryDeploy: true
-    cfApiEndpoint: "https://api.cf.eu10.hana.ondemand.com"
-    cfOrg: "mysubdomain"
+    cfApiEndpoint: "https://api.cf.us10-001.hana.ondemand.com"
+    cfOrg: "73ac3a6ctrial"
     cfSpace: "dev"
-    cfCredentialsId: "deployonbtpcredentials"
+    cfCredentialsId: "deployonbtp"
     deployType: "standard"
     tmsUpload: false
 steps:
